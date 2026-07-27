@@ -1,0 +1,36 @@
+/* Background */
+.stApp {
+    background-color: #f5f7fa;
+}
+
+/* Title */
+h1 {
+    color: #1f4e79;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Sub Heading */
+h3 {
+    color: #0b5394;
+}
+
+/* Buttons */
+.stButton > button {
+    width: 100%;
+    background-color: #1f77b4;
+    color: white;
+    border-radius: 10px;
+    height: 50px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.stButton > button:hover {
+    background-color: #0b5394;
+}
+
+/* Success Box */
+.stAlert {
+    border-radius: 10px;
+}
